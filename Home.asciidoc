@@ -12,5 +12,7 @@ Download a version of https://github.com/logrusFr/ldvelh-combats/releases/downlo
 
 
 ## How to Use ?
-Open a terminal (cmd.exe on windows) or a terminal (bash on linux)
+Open a terminal (cmd.exe on windows) or a terminal (bash on linux).
+[source,shell]
+----
 java -cp ldvelh-combats-<version>.jar fr.dunan.jx.commun.AutoCombatIU
