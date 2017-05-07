@@ -1,4 +1,4 @@
-# Welcome to the ldvelh-combats wiki!
+# Welcome to the ldvelh-combats !
 
 ## short description
 Simulate gamebook character generation and combats primarly for demonspawn serie and others.
