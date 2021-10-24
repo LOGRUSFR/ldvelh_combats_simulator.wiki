@@ -1,4 +1,4 @@
-# Welcome to the ldvelh-combats !
+# Welcome to the ldvelh_combats_simulator !
 
 ## short description
 Simulate gamebook character generation and combats primarly for demonspawn serie and others.
@@ -15,4 +15,4 @@ Download a version of https://github.com/logrusFr/ldvelh-combats/releases/downlo
 Open a terminal (cmd.exe on windows) or a terminal (bash on linux).
 [source,shell]
 ----
-java -cp ldvelh-combats-<version>.jar fr.dunan.jx.commun.AutoCombatIU
+java -cp ldvelh_combats_simulator-<version>.jar fr.dunan.jx.commun.AutoCombatIU
